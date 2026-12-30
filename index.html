@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
+<title>Timely</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="countries.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><h1>🌍 Timely</h1><p>Live World Clock &amp; Time Difference</p></header>
+<main>
+<details class="settings card">
+<summary>⚙️ Settings</summary>
+<div class="settings-grid">
+<label>Theme<select id="theme"><option value="dark">Dark (original)</option><option value="light">Light</option><option value="ocean">Ocean</option><option value="night">Midnight purple</option><option value="custom">Custom</option></select></label>
+<label>Background<input type="color" id="bg"></label>
+<label>Card color<input type="color" id="card"></label>
+<label>Clock color<input type="color" id="accent"></label>
+<label>Second clock color<input type="color" id="second"></label>
+<label>Text color<input type="color" id="ink"></label>
+</div>
+<button id="reset">Reset appearance</button>
+</details>
+<div class="grid">
+<section class="card">
+<h2>🏠 My Country</h2>
+<input id="search1" type="search" placeholder="🔍 Search your country" aria-label="Search your country">
+<select id="country1" aria-label="My country"></select>
+<select id="zone1" aria-label="My time zone"></select>
+<div class="clock" id="clock1">--:--:--</div>
+<div class="detail" id="date1"></div><div class="detail" id="offset1"></div>
+</section>
+<section class="card">
+<h2>🌐 Compare Country</h2>
+<input id="search2" type="search" placeholder="🔍 Search another country" aria-label="Search another country">
+<select id="country2" aria-label="Comparison country"></select>
+<select id="zone2" aria-label="Comparison time zone"></select>
+<div class="clock" id="clock2">--:--:--</div>
+<div class="detail" id="date2"></div><div class="detail" id="offset2"></div>
+</section>
+</div>
+<section class="result">
+<h2>⏱ Time Difference</h2>
+<div id="difference">Loading...</div><div id="explanation" class="detail"></div>
+<button id="toggle">Pause Clock</button>
+</section>
+<section class="card prayer">
+<h2>🕌 Prayer Times</h2>
+<p class="detail">Choose a clock location and enter its city for local prayer times.</p>
+<div class="settings-grid">
+<label>Location<select id="prayerLocation"><option value="1">My country</option><option value="2">Compare country</option></select></label>
+<label>City<input id="city" value="Kuwait City" placeholder="e.g. London"></label>
+<label>Calculation method<select id="method">
+<option value="9">Kuwait</option><option value="3">Muslim World League</option>
+<option value="2">ISNA</option><option value="4">Umm al-Qura, Makkah</option>
+<option value="5">Egyptian General Authority</option><option value="1">Karachi</option>
+<option value="13">Diyanet, Türkiye</option><option value="7">Tehran</option>
+<option value="0">Shia Ithna-Ashari</option><option value="11">Singapore</option>
+</select></label>
+<label>Asr school<select id="school"><option value="0">Standard</option><option value="1">Hanafi</option></select></label>
+</div>
+<button id="loadPrayer">Get prayer times</button>
+<p id="prayerStatus" class="detail" role="status"></p>
+<div id="prayerList" class="prayer-list"></div>
+<small class="detail">Prayer times by <a href="https://aladhan.com/" target="_blank" rel="noopener">AlAdhan</a>. Local authorities may use different schedules.</small>
+</section>
+</main>
+</body>
+</html>

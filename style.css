@@ -1,0 +1,34 @@
+:root {
+ --bg:#0f172a; --card:#1e293b; --accent:#38bdf8; --second:#4ade80;
+ --ink:#f1f5f9; --muted:#94a3b8; --border:#334155; --field:#0f172a;
+ --result:#164e63; --buttonInk:#0f172a;
+}
+* {box-sizing:border-box}
+body {font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);margin:0;padding:22px}
+main {max-width:1050px;margin:auto}
+header {text-align:center;margin-bottom:24px}
+h1 {margin:0;font-size:38px;color:var(--accent)}
+header p,.detail {color:var(--muted)}
+.grid,.settings-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px}
+.card {background:var(--card);border:1px solid var(--border);border-radius:18px;padding:18px}
+h2 {font-size:19px;margin-top:0}
+input,select {width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--ink);font-size:15px;min-width:0}
+section input,section select {margin-bottom:10px}
+label {display:block;font-size:14px}
+label input,label select {margin-top:6px}
+input[type=color] {height:40px;padding:3px}
+.clock {font-size:clamp(25px,4vw,42px);font-weight:bold;color:var(--accent);font-variant-numeric:tabular-nums;margin-top:12px}
+#clock2 {color:var(--second)}
+.detail {margin-top:8px}
+.result {margin-top:18px;padding:18px;background:var(--result);border-radius:16px;text-align:center;color:#f1f5f9}
+.result .detail {color:#cbd5e1}
+#difference {font-size:25px;font-weight:bold}
+button {background:var(--accent);color:var(--buttonInk);border:0;border-radius:8px;padding:10px 20px;cursor:pointer;margin-top:15px;font-weight:bold}
+.settings {margin-bottom:16px}
+summary {cursor:pointer;font-weight:bold}
+.settings[open] summary {margin-bottom:16px}
+.prayer {margin-top:18px}
+.prayer-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0}
+.prayer-item {background:var(--field);border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center}
+.prayer-item strong {display:block;color:var(--accent);font-size:21px;margin-top:6px}
+a {color:var(--accent)}
